@@ -1,8 +1,12 @@
-[Aktuálny stav prostredia - Dostupné entity a stavy]
+[Dostupné entity a stavy]
 {entities_block}
 
 [Požiadavka používateľa]
 "{user_request}"
 
 [Pokyn]
-Vygeneruj výstup v štruktúre {target_structure}.
+Použi výhradne entity zo zoznamu vyššie.
+- Ak sa požiadavka dá jednoznačne splniť pomocou dostupných entít, vráť platný JSON v štruktúre 1.
+- Ak požadované zariadenie/entita v zozname chýba, požiadavka je nejednoznačná alebo akcia nie je možná, vráť chybový JSON v štruktúre 2.
+
+Odpovedz iba čistým JSON objektom bez markdown formátovania a bez sprievodného textu.
