@@ -1,8 +1,30 @@
-from config import ALLOWED_DOMAINS, EXCLUDED_PREFIXES
-
 # Tato cast kodu sluzi na spajanie dotazov z websocketu, aby sme vedeli ktore zariadenie patri kam.
 # Spajanie zariadeni a miestosti funguje cez device_id na zariadenia a area_id na miestnosti.
 # V sucasnej dobe obsahuje len veci potrebne pre zariadenia ktore mam vo vm, dalsie doplnim casom.
+
+ALLOWED_DOMAINS = {
+    "binary_sensor",
+    "climate",
+    "cover",
+    "fan",
+    "light",
+    "switch",
+    "sensor",
+    "person",
+    "zone",
+    "sun",
+}
+
+EXCLUDED_PREFIXES = (
+    "update.",
+    "automation.",
+    "script.",
+    "scene.",
+    "sensor.backup_",
+    "event.backup_",
+    "tts.",
+    "conversation.",
+)
 
 def _extract_possible_states(state_obj: dict) -> str:
     attrs = state_obj.get("attributes", {})

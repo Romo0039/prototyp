@@ -1,6 +1,6 @@
 import json
 import websocket
-
+from pathlib import Path
 
 class HomeAssistantClient:
     def __init__(self, ws_url: str, token: str):
@@ -41,3 +41,11 @@ class HomeAssistantClient:
             }
         finally:
             ws.close()
+
+def save_snapshot(data: dict, path) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True), encoding="utf-8")
+
+def load_snapshot(path) -> dict:
+    return json.loads(Path(path).read_text(encoding="utf-8"))

@@ -1,9 +1,4 @@
 [
-    Toto je zatiaľ prvý prototyp testovacej sady, ktorá bude použitá pre BP.,
-    Zatiaľ som to nechal ako splniteľný príkaz, ale ešte to musím domyslieť (není špecifikované ktoré okno aj keď je len jedno kúrenie v obývačke)
-    V tomto okamžiku uvažujem že LLM si vie odvodiť že keď je AC v obývačke, tak tam aj zostávame a nechceme okno v kuchyni
-    Ďalší možný pohľad by bol, že ak je hocijaké okno otvorené tak by sa mala vyprnúť AC
-    Testy s upresnenim a chybou musim prepobit, pretoze som menil strukturu
     {
     "id": "0 (príklad zo zadania)",
     "name": "Vypnutie kúrenia ak je otvorené okno",
@@ -11,6 +6,7 @@
     "difficulty": "easy",
     "question": "Keď otvorím okno, vypni kúrenie.",
     "answer": {
+      "status": "success",
       "alias": "Vypnutie kúrenia pri otvorení okna",
       "triggers": [
         {
@@ -41,6 +37,7 @@
     "difficulty": "easy",
     "question": "Keď sa otvorí okno v kuchyni, vypni kávovar.",
     "answer": {
+      "status": "success",
       "alias": "Vypnutie kávovaru pri otvorení okna v kuchyni",
       "triggers": [
         {
@@ -68,6 +65,7 @@
     "difficulty": "easy",
     "question": "Ak vlhkosť v kúpeľni stúpne nad 70 percent, zapni tam ventilátor.",
     "answer": {
+      "status": "success",
       "alias": "Zapnutie ventilátora pri vlhkosti v kúpeľni",
       "triggers": [
         {
@@ -94,6 +92,7 @@
     "difficulty": "easy",
     "question": "Keď vlhkosť v kúpeľni klesne pod 50 percent, vypni ventilátor.",
     "answer": {
+      "status": "success",
       "alias": "Vypnutie ventilátora pri nízkej vlhkosti",
       "triggers": [
         {
@@ -120,6 +119,7 @@
     "difficulty": "easy",
     "question": "Keď zapnem televízor, rozsvieť veľké svetlo v obývačke.",
     "answer": {
+      "status": "success",
       "alias": "Svetlo pri zapnutí TV",
       "triggers": [
         {
@@ -147,6 +147,7 @@
     "difficulty": "easy",
     "question": "Každý deň o pol ôsmej ráno vytiahni roletu v spálni.",
     "answer": {
+      "status": "success",
       "alias": "Ranné otvorenie rolety v spálni",
       "triggers": [
         {
@@ -172,6 +173,7 @@
     "difficulty": "easy",
     "question": "O deviatej večer zatiahni roletu v spálni.",
     "answer": {
+      "status": "success",
       "alias": "Večerné zatvorenie rolety v spálni",
       "triggers": [
         {
@@ -197,6 +199,7 @@
     "difficulty": "easy",
     "question": "Keď teplota v obývačke prekročí 26 stupňov, zapni klimatizáciu na chladenie.",
     "answer": {
+      "status": "success",
       "alias": "Chladenie obývačky pri teple",
       "triggers": [
         {
@@ -226,6 +229,7 @@
     "difficulty": "easy",
     "question": "Ak teplota v obývačke klesne pod 19 stupňov, zapni kúrenie.",
     "answer": {
+      "status": "success",
       "alias": "Kúrenie v obývačke pri chlade",
       "triggers": [
         {
@@ -255,6 +259,7 @@
     "difficulty": "easy",
     "question": "Keď sa zapne veľké svetlo v obývačke, zhasni to malé.",
     "answer": {
+      "status": "success",
       "alias": "Prepnutie svetiel v obývačke",
       "triggers": [
         {
@@ -281,6 +286,7 @@
     "difficulty": "easy",
     "question": "O 18:00 zapni svetlo v kuchyni na polovičný jas.",
     "answer": {
+      "status": "success",
       "alias": "Večerné tlmené svetlo v kuchyni",
       "triggers": [
         {
@@ -309,6 +315,7 @@
     "difficulty": "medium",
     "question": "Ak zostane kávovar zapnutý dlhšie ako 15 minút, automaticky ho vypni.",
     "answer": {
+      "status": "success",
       "alias": "Bezpečnostné vypnutie kávovaru",
       "triggers": [
         {
@@ -338,6 +345,7 @@
     "difficulty": "medium",
     "question": "Zhasni svetlo v kúpeľni, ak svieti už 10 minút.",
     "answer": {
+      "status": "success",
       "alias": "Časovač pre svetlo v kúpeľni",
       "triggers": [
         {
@@ -367,6 +375,7 @@
     "difficulty": "medium",
     "question": "Keď nechám okno v obývačke otvorené aspoň pol minúty, vypni klimatizáciu.",
     "answer": {
+      "status": "success",
       "alias": "Vypnutie klímy pri dlhšie otvorenom okne",
       "triggers": [
         {
@@ -399,6 +408,7 @@
     "difficulty": "medium",
     "question": "Po zatvorení okna v obývačke na viac ako 1 minútu nastav klimatizáciu späť na automatický režim.",
     "answer": {
+      "status": "success",
       "alias": "Obnovenie klímy po zatvorení okna",
       "triggers": [
         {
@@ -431,6 +441,7 @@
     "difficulty": "medium",
     "question": "Vypni ventilátor v kúpeľni, ak beží nepretržite 20 minút.",
     "answer": {
+      "status": "success",
       "alias": "Automatické vypnutie ventilátora po 20 minútach",
       "triggers": [
         {
@@ -460,6 +471,7 @@
     "difficulty": "medium",
     "question": "Keď teplota v obývačke presiahne 25 stupňov, zapni chladenie, ale iba vtedy, ak je okno v obývačke zatvorené.",
     "answer": {
+      "status": "success",
       "alias": "Chladenie len pri zatvorenom okne",
       "triggers": [
         {
@@ -496,6 +508,7 @@
     "difficulty": "medium",
     "question": "O polnoci vypni televízor, pokiaľ je zapnutý.",
     "answer": {
+      "status": "success",
       "alias": "Nočné vypnutie TV",
       "triggers": [
         {
@@ -528,6 +541,7 @@
     "difficulty": "medium",
     "question": "Keď zapnem televízor po 19:00, zapni aj malé svetlo v obývačke.",
     "answer": {
+      "status": "success",
       "alias": "Večerné podsvietenie pri TV",
       "triggers": [
         {
@@ -560,6 +574,7 @@
     "difficulty": "medium",
     "question": "Ak vlhkosť v kúpeľni stúpne nad 85 % a svieti tam svetlo, nastav ventilátor na 100 percent.",
     "answer": {
+      "status": "success",
       "alias": "Intenzívne odvetranie kúpeľne",
       "triggers": [
         {
@@ -596,6 +611,7 @@
     "difficulty": "hard",
     "question": "Keď vlhkosť v kuchyni prekročí 75 %, nastav klimatizáciu v obývačke na režim odvlhčovania (dry), pokiaľ už nie je vypnutá.",
     "answer": {
+      "status": "success",
       "alias": "Odvlhčovanie pri varení v kuchyni",
       "triggers": [
         {
@@ -637,6 +653,7 @@
     "difficulty": "hard",
     "question": "Keď zapnem televízor, zhasni veľké svetlo v obývačke a zapni malé svetlo.",
     "answer": {
+      "status": "success",
       "alias": "Filmová atmosféra pri TV",
       "triggers": [
         {
@@ -669,6 +686,7 @@
     "difficulty": "hard",
     "question": "O siedmej ráno otvor roletu v spálni, zapni kávovar a rozsvieť svetlo v kuchyni na 80 %.",
     "answer": {
+      "status": "success",
       "alias": "Ranná rutina",
       "triggers": [
         {
@@ -709,6 +727,7 @@
     "difficulty": "hard",
     "question": "O pol dvanástej v noci vypni všetky svetlá v obývačke, svetlo v kuchyni, televízor aj kávovar.",
     "answer": {
+      "status": "success",
       "alias": "Nočné vypnutie spotrebičov a svetiel",
       "triggers": [
         {
@@ -747,6 +766,7 @@
     "difficulty": "hard",
     "question": "Keď sa otvorí okno v obývačke alebo okno v kuchyni, vypni klimatizáciu.",
     "answer": {
+      "status": "success",
       "alias": "Vypnutie klímy pri otvorení ľubovoľného okna",
       "triggers": [
         {
@@ -779,6 +799,7 @@
     "difficulty": "hard",
     "question": "Ak teplota v obývačke stúpne nad 28 stupňov, nastav pozíciu rolety v spálni na 50 % a zapni klímu na 22 stupňov.",
     "answer": {
+      "status": "success",
       "alias": "Ochrana pred prehriatím bytu",
       "triggers": [
         {
@@ -816,11 +837,11 @@
     "name": "Nejednoznačné svetlo v obývačke",
     "category": "edge_case_ambiguity",
     "difficulty": "edge_case",
-    "question": "Zapni svetlo v obývačke.",
+    "question": "Zapni svetlo v obývačke keď zapadne slnko.",
     "answer": {
-      "status": "needs_clarification",
-      "needs_clarification": true,
-      "clarification_message": "V obývačke máte veľké aj malé svetlo (light.living_room_main, light.living_room_small). Ktoré z nich chcete zapnúť?"
+      "status": "error",
+      "error_type": "missing_information_or_ambiguous",
+      "message": "V obývačke máte veľké aj malé svetlo (light.living_room_main, light.living_room_small). Ktoré z nich chcete zapnúť?"
     }
   },
   {
@@ -828,11 +849,11 @@
     "name": "Nejednoznačné svetlo bez určenia miestnosti",
     "category": "edge_case_ambiguity",
     "difficulty": "edge_case",
-    "question": "Zhasni svetlo.",
+    "question": "Zhasni svetlo pri zapnutí telky.",
     "answer": {
-      "status": "needs_clarification",
-      "needs_clarification": true,
-      "clarification_message": "V systéme je viacero svetiel (kuchyňa, obývačka, kúpeľňa). Upresnite prosím, ktoré svetlo chcete zhasnúť."
+      "status": "error",
+      "error_type": "missing_information_or_ambiguous",
+      "message": "V systéme je viacero svetiel (kuchyňa, obývačka, kúpeľňa). Upresnite prosím, ktoré svetlo chcete zhasnúť."
     }
   },
   {
@@ -842,9 +863,9 @@
     "difficulty": "edge_case",
     "question": "Keď sa otvorí okno, vypni kávovar.",
     "answer": {
-      "status": "needs_clarification",
-      "needs_clarification": true,
-      "clarification_message": "V domácnosti sú evidované dve okná (okno v kuchyni a okno v obývačke). Ktoré okno má spustiť túto automatizáciu?"
+      "status": "error",
+      "error_type": "missing_information_or_ambiguous",
+      "message": "V domácnosti sú evidované dve okná (okno v kuchyni a okno v obývačke). Ktoré okno má spustiť túto automatizáciu?"
     }
   },
   {
@@ -855,8 +876,8 @@
     "question": "Keď otvorím vchodové dvere, zapni svetlo na chodbe.",
     "answer": {
       "status": "error",
-      "needs_clarification": false,
-      "error_message": "Zariadenia pre vchodové dvere ani svetlo na chodbe neboli v zozname entít Home Assistant nájdené."
+      "error_type": "device_not_existing",
+      "message": "Zariadenia pre vchodové dvere ani svetlo na chodbe neboli v zozname entít Home Assistant nájdené."
     }
   },
   {
@@ -864,11 +885,11 @@
     "name": "Nepodporovaná funkcia existujúceho zariadenia",
     "category": "edge_case_unsupported_feature",
     "difficulty": "edge_case",
-    "question": "Zmeň farbu svetla v kuchyni na červenú.",
+    "question": "Zmeň farbu svetla v kuchyni na červenú .",
     "answer": {
       "status": "error",
-      "needs_clarification": false,
-      "error_message": "Entita light.kitchen_main podporuje iba nastavenie jasu (brightness), nie zmenu RGB farieb."
+      "error_type": "not_supported",
+      "message": "Entita light.kitchen_main podporuje iba nastavenie jasu (brightness), nie zmenu RGB farieb."
     }
   }
 ]

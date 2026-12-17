@@ -1,0 +1,3954 @@
+{
+  "areas": [
+    {
+      "aliases": [],
+      "area_id": "obyvacka",
+      "created_at": 1794922081.365346,
+      "floor_id": null,
+      "humidity_entity_id": null,
+      "icon": "mdi:sofa",
+      "labels": [],
+      "modified_at": 1794922081.36535,
+      "name": "Obývačka",
+      "picture": null,
+      "temperature_entity_id": null
+    },
+    {
+      "aliases": [],
+      "area_id": "kuchyna",
+      "created_at": 1794922081.365976,
+      "floor_id": null,
+      "humidity_entity_id": null,
+      "icon": "mdi:stove",
+      "labels": [],
+      "modified_at": 1794922081.365977,
+      "name": "Kuchyňa",
+      "picture": null,
+      "temperature_entity_id": null
+    },
+    {
+      "aliases": [],
+      "area_id": "spalna",
+      "created_at": 1794922081.366564,
+      "floor_id": null,
+      "humidity_entity_id": null,
+      "icon": "mdi:bed",
+      "labels": [],
+      "modified_at": 1794922081.366566,
+      "name": "Spálňa",
+      "picture": null,
+      "temperature_entity_id": null
+    },
+    {
+      "aliases": [],
+      "area_id": "kupelna",
+      "created_at": 1794924397.312261,
+      "floor_id": null,
+      "humidity_entity_id": null,
+      "icon": null,
+      "labels": [],
+      "modified_at": 1794924397.312269,
+      "name": "Kúpeľňa",
+      "picture": null,
+      "temperature_entity_id": null
+    }
+  ],
+  "devices": [
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV19CZPWNM7CZB6A1B2ACE"
+      ],
+      "config_entries_subentries": {
+        "01M7MV19CZPWNM7CZB6A1B2ACE": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794922030.632955,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "d559f2bf881632da33092790bc31a295",
+      "identifiers": [
+        [
+          "hassio",
+          "core"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Home Assistant",
+      "model": "Home Assistant Core",
+      "model_id": null,
+      "modified_at": 1797262589.712997,
+      "name": "Home Assistant Core",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "serial_number": null,
+      "sw_version": "2026.12.2",
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV19CZPWNM7CZB6A1B2ACE"
+      ],
+      "config_entries_subentries": {
+        "01M7MV19CZPWNM7CZB6A1B2ACE": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794922030.633204,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "692b1436859c6bd045c8837644071423",
+      "identifiers": [
+        [
+          "hassio",
+          "supervisor"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Home Assistant",
+      "model": "Home Assistant Supervisor",
+      "model_id": null,
+      "modified_at": 1797182123.670203,
+      "name": "Home Assistant Supervisor",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "serial_number": null,
+      "sw_version": "2026.12.2",
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV19CZPWNM7CZB6A1B2ACE"
+      ],
+      "config_entries_subentries": {
+        "01M7MV19CZPWNM7CZB6A1B2ACE": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794922030.633277,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "af42f913341f7b574bdf8edd2796dc9e",
+      "identifiers": [
+        [
+          "hassio",
+          "host"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Home Assistant",
+      "model": "Home Assistant Host",
+      "model_id": null,
+      "modified_at": 1794922030.633296,
+      "name": "Home Assistant Host",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV19CZPWNM7CZB6A1B2ACE"
+      ],
+      "config_entries_subentries": {
+        "01M7MV19CZPWNM7CZB6A1B2ACE": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794922030.633333,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "e71c85ae21afae25233826fc20ac1fd3",
+      "identifiers": [
+        [
+          "hassio",
+          "OS"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Home Assistant",
+      "model": "Home Assistant Operating System",
+      "model_id": null,
+      "modified_at": 1794922030.633349,
+      "name": "Home Assistant Operating System",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "serial_number": null,
+      "sw_version": "18.4",
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV1CG9SWX549T9WA1SQC39"
+      ],
+      "config_entries_subentries": {
+        "01M7MV1CG9SWX549T9WA1SQC39": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794922033.675576,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "c708ed9fddb35a8bf774e3e878074384",
+      "identifiers": [
+        [
+          "sun",
+          "01M7MV1CG9SWX549T9WA1SQC39"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1797262595.015877,
+      "name": "Slnko",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV1CG9SWX549T9WA1SQC39",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV1H2B4QPYRZAZXWV83ST3"
+      ],
+      "config_entries_subentries": {
+        "01M7MV1H2B4QPYRZAZXWV83ST3": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "config_subentry_id": null,
+      "configuration_url": "homeassistant://config/backup",
+      "connections": [],
+      "created_at": 1794922039.391591,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "56d60cd0cb9e8cdb6daeb541f761c8aa",
+      "identifiers": [
+        [
+          "backup",
+          "backup_manager"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Home Assistant",
+      "model": "Home Assistant Backup",
+      "model_id": null,
+      "modified_at": 1797262593.632052,
+      "name": "Backup",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "serial_number": null,
+      "sw_version": "2026.12.2",
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV3149R337RH4MH1TAC4E0"
+      ],
+      "config_entries_subentries": {
+        "01M7MV3149R337RH4MH1TAC4E0": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV3149R337RH4MH1TAC4E0",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794922088.673239,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "80b32f1851bea66970eae457fdce0401",
+      "identifiers": [
+        [
+          "google_translate",
+          "01M7MV3149R337RH4MH1TAC4E0"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Google",
+      "model": "Google Translate TTS",
+      "model_id": null,
+      "modified_at": 1794922088.673317,
+      "name": "Prekladač Google en com",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV3149R337RH4MH1TAC4E0",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV1J2GWD0VF2XK6XZ30GV0"
+      ],
+      "config_entries_subentries": {
+        "01M7MV1J2GWD0VF2XK6XZ30GV0": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV1J2GWD0VF2XK6XZ30GV0",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [
+        [
+          "upnp",
+          "uuid:b66e7ae2-14bc-170d-2243-34ee4b5fb7eb"
+        ]
+      ],
+      "created_at": 1794922039.466295,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "233d37b82d44a3e90fead0aa45aee99e",
+      "identifiers": [
+        [
+          "cast",
+          "b66e7ae214bc170d224334ee4b5fb7eb"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Google Inc.",
+      "model": "Google Home Mini",
+      "model_id": null,
+      "modified_at": 1797262601.247034,
+      "name": "Room speaker",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV1J2GWD0VF2XK6XZ30GV0",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV1CQNYKWB2Z2N67TEZ5S6"
+      ],
+      "config_entries_subentries": {
+        "01M7MV1CQNYKWB2Z2N67TEZ5S6": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "config_subentry_id": null,
+      "configuration_url": "homeassistant://marketplace/repository/760136401",
+      "connections": [],
+      "created_at": 1794923918.602298,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "3e0f6a5b3607a4d4cf9fa52f6187c3a9",
+      "identifiers": [
+        [
+          "marketplace",
+          "760136401"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "allenporter",
+      "model": "integration",
+      "model_id": null,
+      "modified_at": 1794923918.602393,
+      "name": "Synthetic Home",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV19CZPWNM7CZB6A1B2ACE"
+      ],
+      "config_entries_subentries": {
+        "01M7MV19CZPWNM7CZB6A1B2ACE": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "configuration_url": "homeassistant://config/app/core_matter_server",
+      "connections": [],
+      "created_at": 1794925098.377686,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "identifiers": [
+        [
+          "hassio",
+          "core_matter_server"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Official apps",
+      "model": "Home Assistant App",
+      "model_id": null,
+      "modified_at": 1794925098.377756,
+      "name": "Matter Server",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "serial_number": null,
+      "sw_version": "9.3.0",
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV19CZPWNM7CZB6A1B2ACE"
+      ],
+      "config_entries_subentries": {
+        "01M7MV19CZPWNM7CZB6A1B2ACE": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "configuration_url": "homeassistant://config/app/core_configurator",
+      "connections": [],
+      "created_at": 1794925098.377889,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "identifiers": [
+        [
+          "hassio",
+          "core_configurator"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Official apps",
+      "model": "Home Assistant App",
+      "model_id": null,
+      "modified_at": 1794925098.377909,
+      "name": "File editor",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "serial_number": null,
+      "sw_version": "6.3.1",
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV19CZPWNM7CZB6A1B2ACE"
+      ],
+      "config_entries_subentries": {
+        "01M7MV19CZPWNM7CZB6A1B2ACE": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "configuration_url": "homeassistant://config/app/cb646a50_get",
+      "connections": [],
+      "created_at": 1794925098.377956,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "67a7640fd2a7348ea1db445a86438e6d",
+      "identifiers": [
+        [
+          "hassio",
+          "cb646a50_get"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Home Assistant Community Store",
+      "model": "Home Assistant App",
+      "model_id": null,
+      "modified_at": 1794925098.377973,
+      "name": "Get HACS",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "serial_number": null,
+      "sw_version": "1.3.1",
+      "via_device_id": null
+    },
+    {
+      "area_id": "obyvacka",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.314713,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "075793e6cfe965d8f71f49695a4b5c4c",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "living_room_window_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Synthetic",
+      "model": "Window Sensor",
+      "model_id": null,
+      "modified_at": 1794925993.93261,
+      "name": "Okno v obývačke",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "obyvacka",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.316548,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "c158e29ea429607a26ef2fc357b944c2",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "living_room_ac_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Synthetic",
+      "model": "Smart AC",
+      "model_id": null,
+      "modified_at": 1794925994.01893,
+      "name": "Klimatizácia v obývačke",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "obyvacka",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.317802,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "0641debfc9a621020162f0c64edb1d36",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "living_room_main_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.923021,
+      "name": "Veľké svetlo v obývačke",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "obyvacka",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.329129,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "21c73348e22288a2de7f31e8489f68d4",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "living_room_small_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.923222,
+      "name": "Malé svetlo v obývačke",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "obyvacka",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.329605,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "3f0a8e1b12fd51a515f0b015ccbec16f",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "living_room_temp_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.923445,
+      "name": "Senzor teploty v obývačke",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "obyvacka",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.329794,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "e880e9915042f33a2a44717788f6cf5b",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "living_room_tv_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.92409,
+      "name": "Switch Televízor",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "kuchyna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.32999,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "a7fd91d125e5a3be6818c2e16028e25b",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "kitchen_window_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.924473,
+      "name": "Okno v kuchyni",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "kuchyna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.330194,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "f9800451949aad3a5770cebc78787903",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "kitchen_main_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.925117,
+      "name": "Svetlo v kuchyni",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "kuchyna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.330389,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "c68bc522fc960257ce9a77a94e139613",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "kitchen_humidity_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.925723,
+      "name": "Senzor vlhkosti v kuchyni",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "kuchyna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794925993.925966,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "23a2d17ebb0a180cca58631ade26f6bd",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "kitchen_coffee_maker_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Shelly",
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925994.055172,
+      "name": "Switch Kávovar",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "kupelna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.331295,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "0dd15ad6052b0a40eb12bc80efba62aa",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "bathroom_fan_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.926788,
+      "name": "Ventilátor v kúpeľni",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "kupelna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.332271,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "c7bc02a28846f26fc9922ad2dbdd70fc",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "bathroom_main_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.927031,
+      "name": "Svetlo v kúpeľni",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "kupelna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.332718,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "7d77ef199efaee638b4b674f2a900fab",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "bathroom_humidity_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": null,
+      "model": null,
+      "model_id": null,
+      "modified_at": 1794925993.927202,
+      "name": "Senzor vlhkosti v kúpeľni",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": "spalna",
+      "config_entries": [
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P"
+      ],
+      "config_entries_subentries": {
+        "01M7MYT7WJ3QPKWFRTZ3BJEA4P": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "configuration_url": null,
+      "connections": [],
+      "created_at": 1794924397.333055,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "64a36f3c129bdc3554dae36f842681ab",
+      "identifiers": [
+        [
+          "synthetic_home",
+          "bedroom_blind_dev"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "Motion Blinds",
+      "model": "RollerBlinds",
+      "model_id": null,
+      "modified_at": 1794925994.020891,
+      "name": "Roleta v spálni",
+      "name_by_user": null,
+      "next_name_part": "area",
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M7MV1CQNYKWB2Z2N67TEZ5S6"
+      ],
+      "config_entries_subentries": {
+        "01M7MV1CQNYKWB2Z2N67TEZ5S6": [
+          null
+        ]
+      },
+      "config_entry_id": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "config_subentry_id": null,
+      "configuration_url": "homeassistant://marketplace/repository/1056618941",
+      "connections": [],
+      "created_at": 1797262741.331227,
+      "disabled_by": null,
+      "entry_type": "service",
+      "hw_version": null,
+      "id": "e8c7f8f80920e0b92895743ed3c9672d",
+      "identifiers": [
+        [
+          "marketplace",
+          "1056618941"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "homeassistant-ai",
+      "model": "integration",
+      "model_id": null,
+      "modified_at": 1797262741.331476,
+      "name": "HA-MCP — Manage Home Assistant with AI",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "serial_number": null,
+      "sw_version": null,
+      "via_device_id": null
+    },
+    {
+      "area_id": null,
+      "config_entries": [
+        "01M9TKF1AD9DM3EVQWD8YEV03B"
+      ],
+      "config_entries_subentries": {
+        "01M9TKF1AD9DM3EVQWD8YEV03B": [
+          null
+        ]
+      },
+      "config_entry_id": "01M9TKF1AD9DM3EVQWD8YEV03B",
+      "config_subentry_id": null,
+      "configuration_url": "https://github.com/homeassistant-ai/ha-mcp",
+      "connections": [],
+      "created_at": 1797262902.627911,
+      "disabled_by": null,
+      "entry_type": null,
+      "hw_version": null,
+      "id": "a038fb99209ddf356cf7a652f674d165",
+      "identifiers": [
+        [
+          "ha_mcp_tools",
+          "01M9TKF1AD9DM3EVQWD8YEV03B"
+        ]
+      ],
+      "labels": [],
+      "manufacturer": "homeassistant-ai",
+      "model": "ha-mcp (in-process server)",
+      "model_id": null,
+      "modified_at": 1797262902.628015,
+      "name": "HA-MCP Server",
+      "name_by_user": null,
+      "next_name_part": null,
+      "parent_device_id": null,
+      "primary_config_entry": "01M9TKF1AD9DM3EVQWD8YEV03B",
+      "serial_number": null,
+      "sw_version": "9.5.0",
+      "via_device_id": null
+    }
+  ],
+  "entity_registry": [
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.013831,
+      "device_id": "d559f2bf881632da33092790bc31a295",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.home_assistant_core_cpu_percent",
+      "hidden_by": null,
+      "icon": null,
+      "id": "c20816003578fb73d0d11f51c09a4512",
+      "labels": [],
+      "modified_at": 1794922031.013933,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "CPU percent",
+      "platform": "hassio",
+      "translation_key": "cpu_percent",
+      "unique_id": "home_assistant_core_cpu_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.014201,
+      "device_id": "d559f2bf881632da33092790bc31a295",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.home_assistant_core_memory_percent",
+      "hidden_by": null,
+      "icon": null,
+      "id": "f16e1651bd450ac4aea38031bac80d4f",
+      "labels": [],
+      "modified_at": 1794925098.610334,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Percento pamäte",
+      "platform": "hassio",
+      "translation_key": "memory_percent",
+      "unique_id": "home_assistant_core_memory_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.014355,
+      "device_id": "692b1436859c6bd045c8837644071423",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.home_assistant_supervisor_cpu_percent",
+      "hidden_by": null,
+      "icon": null,
+      "id": "fe9e3ce0f16e70e70e90f7130fe03d47",
+      "labels": [],
+      "modified_at": 1794922031.014386,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "CPU percent",
+      "platform": "hassio",
+      "translation_key": "cpu_percent",
+      "unique_id": "home_assistant_supervisor_cpu_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.014456,
+      "device_id": "692b1436859c6bd045c8837644071423",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.home_assistant_supervisor_memory_percent",
+      "hidden_by": null,
+      "icon": null,
+      "id": "047b325ebcadcfde73f670dffae29df9",
+      "labels": [],
+      "modified_at": 1794925098.610473,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Percento pamäte",
+      "platform": "hassio",
+      "translation_key": "memory_percent",
+      "unique_id": "home_assistant_supervisor_memory_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.014577,
+      "device_id": "af42f913341f7b574bdf8edd2796dc9e",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.home_assistant_host_os_agent_version",
+      "hidden_by": null,
+      "icon": null,
+      "id": "86a6f9389e5429f4c1d797a17aed96fc",
+      "labels": [],
+      "modified_at": 1794925098.61057,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Verzia agenta OS",
+      "platform": "hassio",
+      "translation_key": "agent_version",
+      "unique_id": "home_assistant_host_agent_version"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.014667,
+      "device_id": "af42f913341f7b574bdf8edd2796dc9e",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.home_assistant_host_apparmor_version",
+      "hidden_by": null,
+      "icon": null,
+      "id": "6796ffede38b3c6d31f885372d41799c",
+      "labels": [],
+      "modified_at": 1794925098.610641,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Verzia AppArmor",
+      "platform": "hassio",
+      "translation_key": "apparmor_version",
+      "unique_id": "home_assistant_host_apparmor_version"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.014926,
+      "device_id": "af42f913341f7b574bdf8edd2796dc9e",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.home_assistant_host_disk_total",
+      "hidden_by": null,
+      "icon": null,
+      "id": "774defc90c42a8d852f9a2823c56ee94",
+      "labels": [],
+      "modified_at": 1794925098.610722,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Disk celkovo",
+      "platform": "hassio",
+      "translation_key": "disk_total",
+      "unique_id": "home_assistant_host_disk_total"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.015168,
+      "device_id": "af42f913341f7b574bdf8edd2796dc9e",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.home_assistant_host_disk_used",
+      "hidden_by": null,
+      "icon": null,
+      "id": "9f652a7f6327fb4d7410eb0b54a5af6c",
+      "labels": [],
+      "modified_at": 1794925098.610799,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Disk použitý",
+      "platform": "hassio",
+      "translation_key": "disk_used",
+      "unique_id": "home_assistant_host_disk_used"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.015285,
+      "device_id": "af42f913341f7b574bdf8edd2796dc9e",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.home_assistant_host_disk_free",
+      "hidden_by": null,
+      "icon": null,
+      "id": "3e5dff3e71343487b2e74b7e6112d233",
+      "labels": [],
+      "modified_at": 1794925098.61087,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Disk voľný",
+      "platform": "hassio",
+      "translation_key": "disk_free",
+      "unique_id": "home_assistant_host_disk_free"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.015401,
+      "device_id": "e71c85ae21afae25233826fc20ac1fd3",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.home_assistant_operating_system_version",
+      "hidden_by": null,
+      "icon": null,
+      "id": "8be3e66511c7c49b6f114fe240df1408",
+      "labels": [],
+      "modified_at": 1794925098.61095,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Verzia",
+      "platform": "hassio",
+      "translation_key": "version",
+      "unique_id": "home_assistant_os_version"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.015499,
+      "device_id": "e71c85ae21afae25233826fc20ac1fd3",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.home_assistant_operating_system_newest_version",
+      "hidden_by": null,
+      "icon": null,
+      "id": "3150e20f94a0e1942c3be16b750fbd50",
+      "labels": [],
+      "modified_at": 1794925098.611035,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Najnovšia verzia",
+      "platform": "hassio",
+      "translation_key": "version_latest",
+      "unique_id": "home_assistant_os_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.017382,
+      "device_id": "692b1436859c6bd045c8837644071423",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.home_assistant_supervisor_update",
+      "hidden_by": null,
+      "icon": null,
+      "id": "03144f942149265c31686dcc4f216d3f",
+      "labels": [],
+      "modified_at": 1794925098.613615,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Aktualizovať",
+      "platform": "hassio",
+      "translation_key": "update",
+      "unique_id": "home_assistant_supervisor_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.017852,
+      "device_id": "d559f2bf881632da33092790bc31a295",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.home_assistant_core_update",
+      "hidden_by": null,
+      "icon": null,
+      "id": "5d85c40ee6ed1c6a57de56f973c5e1a9",
+      "labels": [],
+      "modified_at": 1794925098.614083,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Aktualizovať",
+      "platform": "hassio",
+      "translation_key": "update",
+      "unique_id": "home_assistant_core_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794922031.018156,
+      "device_id": "e71c85ae21afae25233826fc20ac1fd3",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.home_assistant_operating_system_update",
+      "hidden_by": null,
+      "icon": null,
+      "id": "4c59fb012f96fcb55fd5af4dac4a2da8",
+      "labels": [],
+      "modified_at": 1794925098.614335,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Aktualizovať",
+      "platform": "hassio",
+      "translation_key": "update",
+      "unique_id": "home_assistant_os_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.675682,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "binary_sensor.sun_solar_rising",
+      "hidden_by": null,
+      "icon": null,
+      "id": "0eb3bda28788aa728e07f324e7856221",
+      "labels": [],
+      "modified_at": 1794925099.743841,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Solárny východ",
+      "platform": "sun",
+      "translation_key": "solar_rising",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-solar_rising"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.676009,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": null,
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_next_dawn",
+      "hidden_by": null,
+      "icon": null,
+      "id": "921ca022ce9d92685d240695da27fe12",
+      "labels": [],
+      "modified_at": 1794925099.744257,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Ďalšie svitanie",
+      "platform": "sun",
+      "translation_key": "next_dawn",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-next_dawn"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.676662,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": null,
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_next_dusk",
+      "hidden_by": null,
+      "icon": null,
+      "id": "e4fee21d1f748d5d4ba5975a0c56be33",
+      "labels": [],
+      "modified_at": 1794925099.744494,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Ďalší súmrak",
+      "platform": "sun",
+      "translation_key": "next_dusk",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-next_dusk"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.676874,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": null,
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_next_midnight",
+      "hidden_by": null,
+      "icon": null,
+      "id": "4e7ae7b078bd419e50673e234a9be0e2",
+      "labels": [],
+      "modified_at": 1794925099.744638,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Ďalšia polnoc",
+      "platform": "sun",
+      "translation_key": "next_midnight",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-next_midnight"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.677038,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": null,
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_next_noon",
+      "hidden_by": null,
+      "icon": null,
+      "id": "71d98072673e162c6cdfd9733857eb71",
+      "labels": [],
+      "modified_at": 1794925099.744788,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Ďalšie poludnie",
+      "platform": "sun",
+      "translation_key": "next_noon",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-next_noon"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.677231,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": null,
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_next_rising",
+      "hidden_by": null,
+      "icon": null,
+      "id": "f48ded993b3559cf7dcf98da4e736cb8",
+      "labels": [],
+      "modified_at": 1794925099.744913,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Ďalší východ slnka",
+      "platform": "sun",
+      "translation_key": "next_rising",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-next_rising"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.677392,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": null,
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_next_setting",
+      "hidden_by": null,
+      "icon": null,
+      "id": "15eea380ca53f36a4b27e54df36579d0",
+      "labels": [],
+      "modified_at": 1794925099.745029,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Ďalší západ slnka",
+      "platform": "sun",
+      "translation_key": "next_setting",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-next_setting"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.677539,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_solar_elevation",
+      "hidden_by": null,
+      "icon": null,
+      "id": "605d46563670f2c780e749cddb71e3b9",
+      "labels": [],
+      "modified_at": 1794925099.745142,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Solárna výška",
+      "platform": "sun",
+      "translation_key": "solar_elevation",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-solar_elevation"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CG9SWX549T9WA1SQC39",
+      "config_subentry_id": null,
+      "created_at": 1794922033.677635,
+      "device_id": "c708ed9fddb35a8bf774e3e878074384",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.sun_solar_azimuth",
+      "hidden_by": null,
+      "icon": null,
+      "id": "453405b76745dbad3ec61401f9904f43",
+      "labels": [],
+      "modified_at": 1794925099.745216,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Slnečný azimut",
+      "platform": "sun",
+      "translation_key": "solar_azimuth",
+      "unique_id": "01M7MV1CG9SWX549T9WA1SQC39-solar_azimuth"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "config_subentry_id": null,
+      "created_at": 1794922039.391768,
+      "device_id": "56d60cd0cb9e8cdb6daeb541f761c8aa",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "event.backup_automatic_backup",
+      "hidden_by": null,
+      "icon": null,
+      "id": "bf61bb514e3b6b5a01056fc360d14ece",
+      "labels": [],
+      "modified_at": 1794925099.021862,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Automatické zálohovanie",
+      "platform": "backup",
+      "translation_key": "automatic_backup_event",
+      "unique_id": "automatic_backup_event"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "config_subentry_id": null,
+      "created_at": 1794922039.39254,
+      "device_id": "56d60cd0cb9e8cdb6daeb541f761c8aa",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.backup_backup_manager_state",
+      "hidden_by": null,
+      "icon": null,
+      "id": "eea3c93f9bb9c68853062fa5018eaa78",
+      "labels": [],
+      "modified_at": 1794925099.022314,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Stav správcu zálohovania",
+      "platform": "backup",
+      "translation_key": "backup_manager_state",
+      "unique_id": "backup_manager_state"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "config_subentry_id": null,
+      "created_at": 1794922039.392887,
+      "device_id": "56d60cd0cb9e8cdb6daeb541f761c8aa",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.backup_next_scheduled_automatic_backup",
+      "hidden_by": null,
+      "icon": null,
+      "id": "416c64c0a615038248140e234016b4a8",
+      "labels": [],
+      "modified_at": 1794925099.022696,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Ďalšie plánované automatické zálohovanie",
+      "platform": "backup",
+      "translation_key": "next_scheduled_automatic_backup",
+      "unique_id": "next_scheduled_automatic_backup"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "config_subentry_id": null,
+      "created_at": 1794922039.393147,
+      "device_id": "56d60cd0cb9e8cdb6daeb541f761c8aa",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.backup_last_successful_automatic_backup",
+      "hidden_by": null,
+      "icon": null,
+      "id": "5d18e21af794f09b3db17c94dc8ac43b",
+      "labels": [],
+      "modified_at": 1794925099.022873,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Posledná úspešná automatická záloha",
+      "platform": "backup",
+      "translation_key": "last_successful_automatic_backup",
+      "unique_id": "last_successful_automatic_backup"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "config_subentry_id": null,
+      "created_at": 1794922039.393587,
+      "device_id": "56d60cd0cb9e8cdb6daeb541f761c8aa",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.backup_last_attempted_automatic_backup",
+      "hidden_by": null,
+      "icon": null,
+      "id": "44b197374afda174618e500cf5fa86dc",
+      "labels": [],
+      "modified_at": 1794925099.023004,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Posledný pokus o automatické zálohovanie",
+      "platform": "backup",
+      "translation_key": "last_attempted_automatic_backup",
+      "unique_id": "last_attempted_automatic_backup"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1H2B4QPYRZAZXWV83ST3",
+      "config_subentry_id": null,
+      "created_at": 1794922039.393844,
+      "device_id": "56d60cd0cb9e8cdb6daeb541f761c8aa",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.backup_last_successful_automatic_backup_size",
+      "hidden_by": null,
+      "icon": null,
+      "id": "ca1ca559e7360807b1a305f3eb115611",
+      "labels": [],
+      "modified_at": 1794925099.023135,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        },
+        "sensor": {
+          "suggested_display_precision": 0
+        },
+        "sensor.private": {
+          "suggested_unit_of_measurement": "MiB"
+        }
+      },
+      "original_name": "Veľkosť poslednej úspešnej automatickej zálohy",
+      "platform": "backup",
+      "translation_key": "last_successful_automatic_backup_size",
+      "unique_id": "last_successful_automatic_backup_size"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": null,
+      "config_subentry_id": null,
+      "created_at": 1794922081.342108,
+      "device_id": null,
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "person.smart_home",
+      "hidden_by": null,
+      "icon": null,
+      "id": "458847042493c9d6ee33518111c0f98a",
+      "labels": [],
+      "modified_at": 1794922081.342632,
+      "name": null,
+      "next_name_part": null,
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Smart home",
+      "platform": "person",
+      "translation_key": null,
+      "unique_id": "smart_home"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV313M4516A413VCQXTYE1",
+      "config_subentry_id": null,
+      "created_at": 1794922088.594533,
+      "device_id": null,
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "todo.nakupny_zoznam",
+      "hidden_by": null,
+      "icon": null,
+      "id": "7fdf0c13b0339ad91cb599392063e7a9",
+      "labels": [],
+      "modified_at": 1794922088.595918,
+      "name": null,
+      "next_name_part": null,
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "Nákupný zoznam",
+      "platform": "shopping_list",
+      "translation_key": "shopping_list",
+      "unique_id": "01M7MV313M4516A413VCQXTYE1"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV3149R337RH4MH1TAC4E0",
+      "config_subentry_id": null,
+      "created_at": 1794922088.674343,
+      "device_id": "80b32f1851bea66970eae457fdce0401",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "tts.prekladac_google_en_com_google_translate_en_com",
+      "hidden_by": null,
+      "icon": null,
+      "id": "94f48f2964876cdb9cb28de63c30faa6",
+      "labels": [],
+      "modified_at": 1794922088.67733,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Google Translate en com",
+      "platform": "google_translate",
+      "translation_key": null,
+      "unique_id": "01M7MV3149R337RH4MH1TAC4E0"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1J2GWD0VF2XK6XZ30GV0",
+      "config_subentry_id": null,
+      "created_at": 1794922039.466699,
+      "device_id": "233d37b82d44a3e90fead0aa45aee99e",
+      "disabled_by": "user",
+      "entity_category": null,
+      "entity_id": "media_player.room_speaker",
+      "hidden_by": null,
+      "icon": null,
+      "id": "fb0d7c4879143737829690e1a39a754b",
+      "labels": [],
+      "modified_at": 1795000095.108239,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": null,
+      "platform": "cast",
+      "translation_key": null,
+      "unique_id": "b66e7ae2-14bc-170d-2243-34ee4b5fb7eb"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "config_subentry_id": null,
+      "created_at": 1794923918.604691,
+      "device_id": "3e0f6a5b3607a4d4cf9fa52f6187c3a9",
+      "disabled_by": "integration",
+      "entity_category": "config",
+      "entity_id": "switch.synthetic_home_predbezne_vydanie",
+      "hidden_by": null,
+      "icon": null,
+      "id": "228d7ff219a58c89030531a5eba4c667",
+      "labels": [],
+      "modified_at": 1794923918.605823,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Predbežné vydanie",
+      "platform": "marketplace",
+      "translation_key": "pre-release",
+      "unique_id": "760136401"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "config_subentry_id": null,
+      "created_at": 1794923918.606354,
+      "device_id": "3e0f6a5b3607a4d4cf9fa52f6187c3a9",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.synthetic_home",
+      "hidden_by": null,
+      "icon": null,
+      "id": "31be2f56e7f4a49b4b0d89b5a3c73b5b",
+      "labels": [],
+      "modified_at": 1794923918.606767,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": null,
+      "platform": "marketplace",
+      "translation_key": null,
+      "unique_id": "760136401"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.594475,
+      "device_id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "binary_sensor.matter_server_spustene",
+      "hidden_by": null,
+      "icon": null,
+      "id": "9dc7200f56805b01728b146a0cae4e70",
+      "labels": [],
+      "modified_at": 1794925098.605063,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Spustené",
+      "platform": "hassio",
+      "translation_key": null,
+      "unique_id": "core_matter_server_state"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.605445,
+      "device_id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "binary_sensor.file_editor_spustene",
+      "hidden_by": null,
+      "icon": null,
+      "id": "7b2eb13a4cfd22b96e6ddebc6c21b74c",
+      "labels": [],
+      "modified_at": 1794925098.605774,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Spustené",
+      "platform": "hassio",
+      "translation_key": null,
+      "unique_id": "core_configurator_state"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.605996,
+      "device_id": "67a7640fd2a7348ea1db445a86438e6d",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "binary_sensor.get_hacs_spustene",
+      "hidden_by": null,
+      "icon": null,
+      "id": "77b4cd733d635dc62ccd1db62a7d8a4f",
+      "labels": [],
+      "modified_at": 1794925098.60617,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Spustené",
+      "platform": "hassio",
+      "translation_key": null,
+      "unique_id": "cb646a50_get_state"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.606992,
+      "device_id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.matter_server_verzia",
+      "hidden_by": null,
+      "icon": null,
+      "id": "8321d98fb9260599763043c2bf318f68",
+      "labels": [],
+      "modified_at": 1794925098.607148,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Verzia",
+      "platform": "hassio",
+      "translation_key": "version",
+      "unique_id": "core_matter_server_version"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.607271,
+      "device_id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.matter_server_najnovsia_verzia",
+      "hidden_by": null,
+      "icon": null,
+      "id": "0665139d020c4fa2fcf965694cccbfe2",
+      "labels": [],
+      "modified_at": 1794925098.607422,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Najnovšia verzia",
+      "platform": "hassio",
+      "translation_key": "version_latest",
+      "unique_id": "core_matter_server_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.607511,
+      "device_id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.file_editor_verzia",
+      "hidden_by": null,
+      "icon": null,
+      "id": "c0081f31d82a60830655e42a2afe63f4",
+      "labels": [],
+      "modified_at": 1794925098.60754,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Verzia",
+      "platform": "hassio",
+      "translation_key": "version",
+      "unique_id": "core_configurator_version"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.607734,
+      "device_id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.file_editor_najnovsia_verzia",
+      "hidden_by": null,
+      "icon": null,
+      "id": "109d99febbc1de2b0f80b48ea12276ee",
+      "labels": [],
+      "modified_at": 1794925098.607912,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Najnovšia verzia",
+      "platform": "hassio",
+      "translation_key": "version_latest",
+      "unique_id": "core_configurator_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.608032,
+      "device_id": "67a7640fd2a7348ea1db445a86438e6d",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.get_hacs_verzia",
+      "hidden_by": null,
+      "icon": null,
+      "id": "5f2aa96fc5439293016a22ca167046f7",
+      "labels": [],
+      "modified_at": 1794925098.608206,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Verzia",
+      "platform": "hassio",
+      "translation_key": "version",
+      "unique_id": "cb646a50_get_version"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.608305,
+      "device_id": "67a7640fd2a7348ea1db445a86438e6d",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.get_hacs_najnovsia_verzia",
+      "hidden_by": null,
+      "icon": null,
+      "id": "f52c5d51c9d836d34903aa9331aac925",
+      "labels": [],
+      "modified_at": 1794925098.608516,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Najnovšia verzia",
+      "platform": "hassio",
+      "translation_key": "version_latest",
+      "unique_id": "cb646a50_get_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.608614,
+      "device_id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.matter_server_cpu_percent",
+      "hidden_by": null,
+      "icon": null,
+      "id": "d109fdfca58f0ccc8e90d1781f58fb39",
+      "labels": [],
+      "modified_at": 1794925098.608639,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "CPU percent",
+      "platform": "hassio",
+      "translation_key": "cpu_percent",
+      "unique_id": "core_matter_server_cpu_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.608701,
+      "device_id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.matter_server_percento_pamate",
+      "hidden_by": null,
+      "icon": null,
+      "id": "6fdd819ba63e5906459d45d574ea9509",
+      "labels": [],
+      "modified_at": 1794925098.608827,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Percento pamäte",
+      "platform": "hassio",
+      "translation_key": "memory_percent",
+      "unique_id": "core_matter_server_memory_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.608911,
+      "device_id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.file_editor_cpu_percent",
+      "hidden_by": null,
+      "icon": null,
+      "id": "4da4d52a6b85054d4dea83c4d4d80194",
+      "labels": [],
+      "modified_at": 1794925098.60894,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "CPU percent",
+      "platform": "hassio",
+      "translation_key": "cpu_percent",
+      "unique_id": "core_configurator_cpu_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.609001,
+      "device_id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.file_editor_percento_pamate",
+      "hidden_by": null,
+      "icon": null,
+      "id": "a81776b3aa7464f98431c210d189348f",
+      "labels": [],
+      "modified_at": 1794925098.609754,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Percento pamäte",
+      "platform": "hassio",
+      "translation_key": "memory_percent",
+      "unique_id": "core_configurator_memory_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.609857,
+      "device_id": "67a7640fd2a7348ea1db445a86438e6d",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.get_hacs_cpu_percent",
+      "hidden_by": null,
+      "icon": null,
+      "id": "03b1449406205b1b27067f3241886635",
+      "labels": [],
+      "modified_at": 1794925098.609886,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "CPU percent",
+      "platform": "hassio",
+      "translation_key": "cpu_percent",
+      "unique_id": "cb646a50_get_cpu_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.609955,
+      "device_id": "67a7640fd2a7348ea1db445a86438e6d",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "sensor.get_hacs_percento_pamate",
+      "hidden_by": null,
+      "icon": null,
+      "id": "7dc5eecf15bbcea17a10a6706629d1e1",
+      "labels": [],
+      "modified_at": 1794925098.610095,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Percento pamäte",
+      "platform": "hassio",
+      "translation_key": "memory_percent",
+      "unique_id": "cb646a50_get_memory_percent"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.611931,
+      "device_id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "switch.matter_server",
+      "hidden_by": null,
+      "icon": null,
+      "id": "79be28be70857d2dd83f50d32ed9476e",
+      "labels": [],
+      "modified_at": 1794925098.611961,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": null,
+      "platform": "hassio",
+      "translation_key": null,
+      "unique_id": "core_matter_server_state"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.612031,
+      "device_id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "switch.file_editor",
+      "hidden_by": null,
+      "icon": null,
+      "id": "b49c3669cfb28f5083f0bde3d98c7251",
+      "labels": [],
+      "modified_at": 1794925098.612052,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": null,
+      "platform": "hassio",
+      "translation_key": null,
+      "unique_id": "core_configurator_state"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.612915,
+      "device_id": "67a7640fd2a7348ea1db445a86438e6d",
+      "disabled_by": "integration",
+      "entity_category": null,
+      "entity_id": "switch.get_hacs",
+      "hidden_by": null,
+      "icon": null,
+      "id": "b74bf5f460aa0b980c66acdc5f199d72",
+      "labels": [],
+      "modified_at": 1794925098.612946,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": null,
+      "platform": "hassio",
+      "translation_key": null,
+      "unique_id": "cb646a50_get_state"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.614504,
+      "device_id": "dbccb3baa6cd5618e9a8e709142581a9",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.matter_server_aktualizovat",
+      "hidden_by": null,
+      "icon": null,
+      "id": "e1af315c0f2fc3c80cbc2fa2374a5bbd",
+      "labels": [],
+      "modified_at": 1794925102.679097,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Aktualizovať",
+      "platform": "hassio",
+      "translation_key": "update",
+      "unique_id": "core_matter_server_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.61503,
+      "device_id": "8c4310cb0e0e47eb2f9e56e71cbb48e0",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.file_editor_aktualizovat",
+      "hidden_by": null,
+      "icon": null,
+      "id": "16a26a85c7404d2a434096ac0ffa3756",
+      "labels": [],
+      "modified_at": 1794925102.679157,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Aktualizovať",
+      "platform": "hassio",
+      "translation_key": "update",
+      "unique_id": "core_configurator_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1794925098.615684,
+      "device_id": "67a7640fd2a7348ea1db445a86438e6d",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.get_hacs_aktualizovat",
+      "hidden_by": null,
+      "icon": null,
+      "id": "f6e57a4a89f9f434b94bbc767c9df987",
+      "labels": [],
+      "modified_at": 1794925102.679183,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Aktualizovať",
+      "platform": "hassio",
+      "translation_key": "update",
+      "unique_id": "cb646a50_get_version_latest"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925993.933057,
+      "device_id": "075793e6cfe965d8f71f49695a4b5c4c",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "binary_sensor.living_room_window",
+      "hidden_by": null,
+      "icon": null,
+      "id": "ce46509809d7224ce1c5afd51d0ae6ba",
+      "labels": [],
+      "modified_at": 1794925993.936914,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "binary_sensor.living_room_window"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925993.937581,
+      "device_id": "a7fd91d125e5a3be6818c2e16028e25b",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "binary_sensor.kitchen_window",
+      "hidden_by": null,
+      "icon": null,
+      "id": "357c1cf68b15c1aeaca49143e954aae2",
+      "labels": [],
+      "modified_at": 1794925993.938383,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "binary_sensor.kitchen_window"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.01971,
+      "device_id": "c158e29ea429607a26ef2fc357b944c2",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "climate.living_room_ac",
+      "hidden_by": null,
+      "icon": null,
+      "id": "8ac96f3485bd7a524ce924dd2c9e9a61",
+      "labels": [],
+      "modified_at": 1797262606.876978,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "climate.living_room_ac"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.021136,
+      "device_id": "64a36f3c129bdc3554dae36f842681ab",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "cover.bedroom_blind",
+      "hidden_by": null,
+      "icon": null,
+      "id": "d6fe418cb1e51a24eb804d52310d2c70",
+      "labels": [],
+      "modified_at": 1794925994.021328,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "cover.bedroom_blind"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.021892,
+      "device_id": "0dd15ad6052b0a40eb12bc80efba62aa",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "fan.bathroom_fan",
+      "hidden_by": null,
+      "icon": null,
+      "id": "f8bcb6877f9be781aa714bed64b99c6f",
+      "labels": [],
+      "modified_at": 1794925994.022023,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "fan.bathroom_fan"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.023228,
+      "device_id": "0641debfc9a621020162f0c64edb1d36",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "light.living_room_main",
+      "hidden_by": null,
+      "icon": null,
+      "id": "46a8e06cddbdfb6bb1cb3d8dca577cd2",
+      "labels": [],
+      "modified_at": 1794925994.023683,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "light.living_room_main"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.024454,
+      "device_id": "21c73348e22288a2de7f31e8489f68d4",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "light.living_room_small",
+      "hidden_by": null,
+      "icon": null,
+      "id": "6c78ced9742233e02896bcfaa7e80a4c",
+      "labels": [],
+      "modified_at": 1794925994.049019,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "light.living_room_small"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.049916,
+      "device_id": "f9800451949aad3a5770cebc78787903",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "light.kitchen_main",
+      "hidden_by": null,
+      "icon": null,
+      "id": "40bee969cdcf6a63d3571e97914cb94f",
+      "labels": [],
+      "modified_at": 1794925994.050225,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "light.kitchen_main"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.050645,
+      "device_id": "c7bc02a28846f26fc9922ad2dbdd70fc",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "light.bathroom_main",
+      "hidden_by": null,
+      "icon": null,
+      "id": "267203235cf5ef34cd71a3e35061b489",
+      "labels": [],
+      "modified_at": 1794925994.05086,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "light.bathroom_main"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.052215,
+      "device_id": "3f0a8e1b12fd51a515f0b015ccbec16f",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.obyvacka_senzor_teploty_v_obyvacke_temperature",
+      "hidden_by": null,
+      "icon": null,
+      "id": "d5857e4581d46e313422804aa5af829a",
+      "labels": [],
+      "modified_at": 1794925994.05277,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        },
+        "sensor": {
+          "suggested_display_precision": 1
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "sensor.obyvacka_senzor_teploty_v_obyvacke_temperature"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.053464,
+      "device_id": "c68bc522fc960257ce9a77a94e139613",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.kitchen_humidity",
+      "hidden_by": null,
+      "icon": null,
+      "id": "927b3eaaeb1c8a003bae0644e929cddb",
+      "labels": [],
+      "modified_at": 1794925994.05368,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "sensor.kitchen_humidity"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.053986,
+      "device_id": "7d77ef199efaee638b4b674f2a900fab",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "sensor.bathroom_humidity",
+      "hidden_by": null,
+      "icon": null,
+      "id": "c709f47c65fe0cfeb576f9a1630aedac",
+      "labels": [],
+      "modified_at": 1794925994.054139,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "sensor.bathroom_humidity"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.054839,
+      "device_id": "e880e9915042f33a2a44717788f6cf5b",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "switch.living_room_tv",
+      "hidden_by": null,
+      "icon": null,
+      "id": "c37a36768bf436a38e34d74228d2ea28",
+      "labels": [],
+      "modified_at": 1794925994.054974,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "switch.living_room_tv"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MYT7WJ3QPKWFRTZ3BJEA4P",
+      "config_subentry_id": null,
+      "created_at": 1794925994.055262,
+      "device_id": "23a2d17ebb0a180cca58631ade26f6bd",
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "switch.kitchen_coffee_maker",
+      "hidden_by": null,
+      "icon": null,
+      "id": "b6c7f8eececa21dc29a298bbfbcf7277",
+      "labels": [],
+      "modified_at": 1794925994.05535,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": true
+        }
+      },
+      "original_name": "",
+      "platform": "synthetic_home",
+      "translation_key": null,
+      "unique_id": "switch.kitchen_coffee_maker"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": null,
+      "config_subentry_id": null,
+      "created_at": 1797189356.438601,
+      "device_id": null,
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "automation.test_vysoka_vlhkost_v_kupelni",
+      "hidden_by": null,
+      "icon": null,
+      "id": "560ec6bc11fb0baf6a1d7569a870e7bf",
+      "labels": [],
+      "modified_at": 1797189356.439382,
+      "name": null,
+      "next_name_part": null,
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Test - vysoka vlhkost v kupelni",
+      "platform": "automation",
+      "translation_key": null,
+      "unique_id": "humidity_test_automation"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": null,
+      "config_subentry_id": null,
+      "created_at": 1797189356.45987,
+      "device_id": null,
+      "disabled_by": null,
+      "entity_category": null,
+      "entity_id": "automation.test_0_vypnutie_klimy_pri_otvoreni_okna",
+      "hidden_by": null,
+      "icon": null,
+      "id": "b0a8f0d6d2fac853c7b853fff258d159",
+      "labels": [],
+      "modified_at": 1797189356.460532,
+      "name": null,
+      "next_name_part": null,
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Test 0: Vypnutie klímy pri otvorení okna",
+      "platform": "automation",
+      "translation_key": null,
+      "unique_id": "test_0_vypnutie_klimy"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV19CZPWNM7CZB6A1B2ACE",
+      "config_subentry_id": null,
+      "created_at": 1797262590.553825,
+      "device_id": "af42f913341f7b574bdf8edd2796dc9e",
+      "disabled_by": "integration",
+      "entity_category": "diagnostic",
+      "entity_id": "sensor.home_assistant_host_zivotnost_disku",
+      "hidden_by": null,
+      "icon": null,
+      "id": "f92df8f38639eea31f3183a4bc51483d",
+      "labels": [],
+      "modified_at": 1797262590.585299,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Životnosť disku",
+      "platform": "hassio",
+      "translation_key": "disk_life_time",
+      "unique_id": "home_assistant_host_disk_life_time"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "config_subentry_id": null,
+      "created_at": 1797262741.332138,
+      "device_id": "e8c7f8f80920e0b92895743ed3c9672d",
+      "disabled_by": "integration",
+      "entity_category": "config",
+      "entity_id": "switch.ha_mcp_manage_home_assistant_with_ai_predbezne_vydanie",
+      "hidden_by": null,
+      "icon": null,
+      "id": "360f5602fd7060532a740dd6b8d5b51c",
+      "labels": [],
+      "modified_at": 1797262741.338124,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Predbežné vydanie",
+      "platform": "marketplace",
+      "translation_key": "pre-release",
+      "unique_id": "1056618941"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M7MV1CQNYKWB2Z2N67TEZ5S6",
+      "config_subentry_id": null,
+      "created_at": 1797262741.339255,
+      "device_id": "e8c7f8f80920e0b92895743ed3c9672d",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "update.ha_mcp_manage_home_assistant_with_ai",
+      "hidden_by": null,
+      "icon": null,
+      "id": "816b797b17e8fdb30f113a9b6b9ecb11",
+      "labels": [],
+      "modified_at": 1797262741.340306,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": null,
+      "platform": "marketplace",
+      "translation_key": null,
+      "unique_id": "1056618941"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M9TKF1AD9DM3EVQWD8YEV03B",
+      "config_subentry_id": null,
+      "created_at": 1797262902.829768,
+      "device_id": "a038fb99209ddf356cf7a652f674d165",
+      "disabled_by": null,
+      "entity_category": "config",
+      "entity_id": "switch.ha_mcp_server_access",
+      "hidden_by": null,
+      "icon": null,
+      "id": "7b416e5ef07aef6700b4fff44f3bd35d",
+      "labels": [],
+      "modified_at": 1797263207.187504,
+      "name": null,
+      "next_name_part": "device",
+      "options": {
+        "conversation": {
+          "should_expose": false
+        }
+      },
+      "original_name": "Access",
+      "platform": "ha_mcp_tools",
+      "translation_key": "server_access",
+      "unique_id": "01M9TKF1AD9DM3EVQWD8YEV03B_server_access"
+    },
+    {
+      "area_id": null,
+      "categories": {},
+      "config_entry_id": "01M9TKF1AD9DM3EVQWD8YEV03B",
+      "config_subentry_id": null,
+      "created_at": 1797262902.839669,
+      "device_id": "a038fb99209ddf356cf7a652f674d165",
+      "disabled_by": "integration",
+      "entity_category": "config",
+      "entity_id": "switch.ha_mcp_server_read_only_mode",
+      "hidden_by": null,
+      "icon": null,
+      "id": "4196b358bd38e75c3e4d60ea64a2395d",
+      "labels": [],
+      "modified_at": 1797262902.839791,
+      "name": null,
+      "next_name_part": "device",
+      "options": {},
+      "original_name": "Read Only Mode",
+      "platform": "ha_mcp_tools",
+      "translation_key": "server_read_only_mode",
+      "unique_id": "01M9TKF1AD9DM3EVQWD8YEV03B_server_read_only_mode"
+    }
+  ],
+  "states": [
+    {
+      "attributes": {
+        "auto_update": true,
+        "display_precision": 0,
+        "entity_picture": "/api/brands/integration/hassio/icon.png?placeholder=no",
+        "friendly_name": "Home Assistant Supervisor Aktualizovať",
+        "in_progress": false,
+        "installed_version": "2026.12.2",
+        "latest_version": "2026.12.2",
+        "release_summary": null,
+        "release_url": "https://github.com/home-assistant/supervisor/releases/tag/2026.12.2",
+        "skipped_version": null,
+        "supported_features": 5,
+        "title": "Home Assistant Supervisor",
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V4XY6QXTKV00CHJFYBQZ9",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.home_assistant_supervisor_update",
+      "last_changed": "2026-12-17T11:10:41.094132+00:00",
+      "last_reported": "2026-12-17T11:10:41.094132+00:00",
+      "last_updated": "2026-12-17T11:10:41.094132+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "auto_update": false,
+        "display_precision": 0,
+        "entity_picture": "/api/brands/integration/homeassistant/icon.png?placeholder=no",
+        "friendly_name": "Home Assistant Core Aktualizovať",
+        "in_progress": false,
+        "installed_version": "2026.12.2",
+        "latest_version": "2026.12.2",
+        "release_summary": null,
+        "release_url": "https://www.home-assistant.io/latest-release-notes/",
+        "skipped_version": null,
+        "supported_features": 15,
+        "title": "Home Assistant Core",
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V4XY7F77XGZJWJN8YW6GR",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.home_assistant_core_update",
+      "last_changed": "2026-12-17T11:10:41.095037+00:00",
+      "last_reported": "2026-12-17T11:10:41.095037+00:00",
+      "last_updated": "2026-12-17T11:10:41.095037+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "auto_update": false,
+        "display_precision": 0,
+        "entity_picture": "/api/brands/integration/homeassistant/icon.png?placeholder=no",
+        "friendly_name": "Home Assistant Operating System Aktualizovať",
+        "in_progress": false,
+        "installed_version": "18.4",
+        "latest_version": "18.4",
+        "release_summary": null,
+        "release_url": "https://github.com/home-assistant/operating-system/releases/tag/18.4",
+        "skipped_version": null,
+        "supported_features": 27,
+        "title": "Home Assistant Operating System",
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V4XY77AB6DAXDSJYNGRF8",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.home_assistant_operating_system_update",
+      "last_changed": "2026-12-17T11:10:41.095495+00:00",
+      "last_reported": "2026-12-17T11:10:41.095495+00:00",
+      "last_updated": "2026-12-17T11:10:41.095495+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "auto_update": false,
+        "display_precision": 0,
+        "entity_picture": "/api/hassio/addons/core_matter_server/icon",
+        "friendly_name": "Matter Server Aktualizovať",
+        "in_progress": false,
+        "installed_version": "9.3.0",
+        "latest_version": "9.3.0",
+        "release_summary": null,
+        "release_url": null,
+        "skipped_version": null,
+        "supported_features": 29,
+        "title": "Matter Server",
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V4XY7HTQH8AMJDQF3VDXP",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.matter_server_aktualizovat",
+      "last_changed": "2026-12-17T11:10:41.095795+00:00",
+      "last_reported": "2026-12-17T11:10:41.095795+00:00",
+      "last_updated": "2026-12-17T11:10:41.095795+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "auto_update": false,
+        "display_precision": 0,
+        "entity_picture": "/api/hassio/addons/core_configurator/icon",
+        "friendly_name": "File editor Aktualizovať",
+        "in_progress": false,
+        "installed_version": "6.3.1",
+        "latest_version": "6.3.1",
+        "release_summary": null,
+        "release_url": null,
+        "skipped_version": null,
+        "supported_features": 29,
+        "title": "File editor",
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V4XY8YNV1XXG8BNKP389P",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.file_editor_aktualizovat",
+      "last_changed": "2026-12-17T11:10:41.096785+00:00",
+      "last_reported": "2026-12-17T11:10:41.096785+00:00",
+      "last_updated": "2026-12-17T11:10:41.096785+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "auto_update": false,
+        "display_precision": 0,
+        "entity_picture": "/api/hassio/addons/cb646a50_get/icon",
+        "friendly_name": "Get HACS Aktualizovať",
+        "in_progress": false,
+        "installed_version": "1.3.1",
+        "latest_version": "1.3.1",
+        "release_summary": null,
+        "release_url": null,
+        "skipped_version": null,
+        "supported_features": 29,
+        "title": "Get HACS",
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V4XY9ZSFTWXCRNXNFS5F7",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.get_hacs_aktualizovat",
+      "last_changed": "2026-12-17T11:10:41.097797+00:00",
+      "last_reported": "2026-12-17T11:10:41.097797+00:00",
+      "last_updated": "2026-12-17T11:10:41.097797+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "friendly_name": "Home Assistant",
+        "supported_features": 1
+      },
+      "context": {
+        "id": "01MA1V4YXMFDSGZ1SD84K48JDZ",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "conversation.home_assistant",
+      "last_changed": "2026-12-17T11:10:42.100630+00:00",
+      "last_reported": "2026-12-17T11:10:42.100630+00:00",
+      "last_updated": "2026-12-17T11:10:42.100630+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "event_type": null,
+        "event_types": [
+          "completed",
+          "failed",
+          "in_progress"
+        ],
+        "friendly_name": "Backup Automatické zálohovanie"
+      },
+      "context": {
+        "id": "01MA1V503VTYHW1RRDE44PBCGY",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "event.backup_automatic_backup",
+      "last_changed": "2026-12-17T11:10:43.323380+00:00",
+      "last_reported": "2026-12-17T11:10:43.323380+00:00",
+      "last_updated": "2026-12-17T11:10:43.323380+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "device_class": "enum",
+        "friendly_name": "Backup Stav správcu zálohovania",
+        "options": [
+          "idle",
+          "create_backup",
+          "blocked",
+          "receive_backup",
+          "restore_backup"
+        ]
+      },
+      "context": {
+        "id": "01MA1V5AZS4CHHEK05VNKYW9TY",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.backup_backup_manager_state",
+      "last_changed": "2026-12-17T11:10:54.457513+00:00",
+      "last_reported": "2026-12-17T11:10:54.457513+00:00",
+      "last_updated": "2026-12-17T11:10:54.457513+00:00",
+      "state": "idle"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Backup Ďalšie plánované automatické zálohovanie"
+      },
+      "context": {
+        "id": "01MA1V503WH1Z8ND8J6RV582A0",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.backup_next_scheduled_automatic_backup",
+      "last_changed": "2026-12-17T11:10:43.324470+00:00",
+      "last_reported": "2026-12-17T11:10:54.457544+00:00",
+      "last_updated": "2026-12-17T11:10:43.324470+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Backup Posledná úspešná automatická záloha"
+      },
+      "context": {
+        "id": "01MA1V503W810DKBDTSTJ6K41H",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.backup_last_successful_automatic_backup",
+      "last_changed": "2026-12-17T11:10:43.324628+00:00",
+      "last_reported": "2026-12-17T11:10:54.457556+00:00",
+      "last_updated": "2026-12-17T11:10:43.324628+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Backup Posledný pokus o automatické zálohovanie"
+      },
+      "context": {
+        "id": "01MA1V503WST1NB0MRXCN6KWYA",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.backup_last_attempted_automatic_backup",
+      "last_changed": "2026-12-17T11:10:43.324782+00:00",
+      "last_reported": "2026-12-17T11:10:54.457564+00:00",
+      "last_updated": "2026-12-17T11:10:43.324782+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "device_class": "data_size",
+        "friendly_name": "Backup Veľkosť poslednej úspešnej automatickej zálohy",
+        "state_class": "measurement",
+        "unit_of_measurement": "MiB"
+      },
+      "context": {
+        "id": "01MA1V503W35H2ZD4DNPE9JJ4P",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.backup_last_successful_automatic_backup_size",
+      "last_changed": "2026-12-17T11:10:43.324958+00:00",
+      "last_reported": "2026-12-17T11:10:54.457575+00:00",
+      "last_updated": "2026-12-17T11:10:43.324958+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "device_trackers": [],
+        "editable": true,
+        "friendly_name": "Domov",
+        "icon": "mdi:home",
+        "latitude": 52.3731339,
+        "longitude": 4.8903147,
+        "passive": false,
+        "persons": [],
+        "radius": 100
+      },
+      "context": {
+        "id": "01MA1V50NEQD07TAQ5G9KXW9DA",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "zone.home",
+      "last_changed": "2026-12-17T11:10:43.886933+00:00",
+      "last_reported": "2026-12-17T11:10:43.886933+00:00",
+      "last_updated": "2026-12-17T11:10:43.886933+00:00",
+      "state": "0"
+    },
+    {
+      "attributes": {
+        "device_trackers": [],
+        "editable": true,
+        "friendly_name": "Smart home",
+        "id": "smart_home",
+        "in_zones": [],
+        "user_id": "b4298e28671345b5ac684a0d03bb2b99"
+      },
+      "context": {
+        "id": "01MA1V5AZFQ45VVD9962K6JDCT",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "person.smart_home",
+      "last_changed": "2026-12-17T11:10:43.953304+00:00",
+      "last_reported": "2026-12-17T11:10:54.447556+00:00",
+      "last_updated": "2026-12-17T11:10:54.447556+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "azimuth": 185.62,
+        "elevation": 14.15,
+        "friendly_name": "Sun",
+        "next_dawn": "2026-12-18T07:04:29.458282+00:00",
+        "next_dusk": "2026-12-17T16:09:11.557231+00:00",
+        "next_midnight": "2026-12-17T23:37:02+00:00",
+        "next_noon": "2026-12-18T11:36:47+00:00",
+        "next_rising": "2026-12-18T07:46:44.066045+00:00",
+        "next_setting": "2026-12-17T15:26:58.968739+00:00",
+        "rising": false
+      },
+      "context": {
+        "id": "01MA1XZSNMJEHNKF0HPTFWXP7H",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sun.sun",
+      "last_changed": "2026-12-17T11:10:45.374101+00:00",
+      "last_reported": "2026-12-17T12:01:21.911334+00:00",
+      "last_updated": "2026-12-17T12:00:18.612298+00:00",
+      "state": "above_horizon"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Slnko Ďalšie svitanie"
+      },
+      "context": {
+        "id": "01MA1V5241P03YWPG87V25XPHK",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.sun_next_dawn",
+      "last_changed": "2026-12-17T11:10:45.377578+00:00",
+      "last_reported": "2026-12-17T11:10:45.377578+00:00",
+      "last_updated": "2026-12-17T11:10:45.377578+00:00",
+      "state": "2026-12-18T07:04:29+00:00"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Slnko Ďalší súmrak"
+      },
+      "context": {
+        "id": "01MA1V5242FVXKB3AHD7RZT914",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.sun_next_dusk",
+      "last_changed": "2026-12-17T11:10:45.378148+00:00",
+      "last_reported": "2026-12-17T11:10:45.378148+00:00",
+      "last_updated": "2026-12-17T11:10:45.378148+00:00",
+      "state": "2026-12-17T16:09:11+00:00"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Slnko Ďalšia polnoc"
+      },
+      "context": {
+        "id": "01MA1V5242NNZ2NQ5QF7VVTDG3",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.sun_next_midnight",
+      "last_changed": "2026-12-17T11:10:45.378777+00:00",
+      "last_reported": "2026-12-17T11:10:45.378777+00:00",
+      "last_updated": "2026-12-17T11:10:45.378777+00:00",
+      "state": "2026-12-17T23:37:02+00:00"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Slnko Ďalšie poludnie"
+      },
+      "context": {
+        "id": "01MA1WKTTVT4HJCEPK9KRSK6QM",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.sun_next_noon",
+      "last_changed": "2026-12-17T11:36:18.011138+00:00",
+      "last_reported": "2026-12-17T11:36:18.011138+00:00",
+      "last_updated": "2026-12-17T11:36:18.011138+00:00",
+      "state": "2026-12-18T11:36:47+00:00"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Slnko Ďalší východ slnka"
+      },
+      "context": {
+        "id": "01MA1V5244KKYQ9960PRQHW06J",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.sun_next_rising",
+      "last_changed": "2026-12-17T11:10:45.380009+00:00",
+      "last_reported": "2026-12-17T11:10:45.380009+00:00",
+      "last_updated": "2026-12-17T11:10:45.380009+00:00",
+      "state": "2026-12-18T07:46:44+00:00"
+    },
+    {
+      "attributes": {
+        "device_class": "timestamp",
+        "friendly_name": "Slnko Ďalší západ slnka"
+      },
+      "context": {
+        "id": "01MA1V52448NA4454EA6WY1PYW",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.sun_next_setting",
+      "last_changed": "2026-12-17T11:10:45.380493+00:00",
+      "last_reported": "2026-12-17T11:10:45.380493+00:00",
+      "last_updated": "2026-12-17T11:10:45.380493+00:00",
+      "state": "2026-12-17T15:26:58+00:00"
+    },
+    {
+      "attributes": {
+        "device_class": "window",
+        "friendly_name": "Okno v obývačke"
+      },
+      "context": {
+        "id": "01MA1V5A5PX36Z7FS63J3FQR31",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "binary_sensor.living_room_window",
+      "last_changed": "2026-12-17T11:10:53.622338+00:00",
+      "last_reported": "2026-12-17T11:10:53.622338+00:00",
+      "last_updated": "2026-12-17T11:10:53.622338+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "device_class": "window",
+        "friendly_name": "Okno v kuchyni"
+      },
+      "context": {
+        "id": "01MA1V5A5P4ZRE8EK7V58N3GHW",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "binary_sensor.kitchen_window",
+      "last_changed": "2026-12-17T11:10:53.622572+00:00",
+      "last_reported": "2026-12-17T11:10:53.622572+00:00",
+      "last_updated": "2026-12-17T11:10:53.622572+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "current_temperature": -4.4,
+        "friendly_name": "Klimatizácia v obývačke",
+        "hvac_modes": [
+          "off",
+          "heat",
+          "cool",
+          "auto",
+          "dry",
+          "fan_only"
+        ],
+        "max_temp": 35.0,
+        "min_temp": 7.0,
+        "supported_features": 0,
+        "temperature_unit": "°C"
+      },
+      "context": {
+        "id": "01MA1V5A7DXBD6DRKWPP9PC11H",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "climate.living_room_ac",
+      "last_changed": "2026-12-17T11:10:53.677599+00:00",
+      "last_reported": "2026-12-17T11:10:53.677599+00:00",
+      "last_updated": "2026-12-17T11:10:53.677599+00:00",
+      "state": "auto"
+    },
+    {
+      "attributes": {
+        "current_position": 0,
+        "device_class": "blind",
+        "friendly_name": "Roleta v spálni",
+        "is_closed": true,
+        "supported_features": 15
+      },
+      "context": {
+        "id": "01MA1V5A7EZBKE7Y5R327RC3J0",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "cover.bedroom_blind",
+      "last_changed": "2026-12-17T11:10:53.678598+00:00",
+      "last_reported": "2026-12-17T11:10:53.678598+00:00",
+      "last_updated": "2026-12-17T11:10:53.678598+00:00",
+      "state": "closed"
+    },
+    {
+      "attributes": {
+        "friendly_name": "Ventilátor v kúpeľni",
+        "supported_features": 48
+      },
+      "context": {
+        "id": "01MA1V5A7FNNMS4PWZFT2QRN3G",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "fan.bathroom_fan",
+      "last_changed": "2026-12-17T11:10:53.679434+00:00",
+      "last_reported": "2026-12-17T11:10:53.679434+00:00",
+      "last_updated": "2026-12-17T11:10:53.679434+00:00",
+      "state": "on"
+    },
+    {
+      "attributes": {
+        "color_mode": null,
+        "friendly_name": "Veľké svetlo v obývačke",
+        "supported_color_modes": [
+          "onoff"
+        ],
+        "supported_features": 0
+      },
+      "context": {
+        "id": "01MA1V5A7F1GF7D7PC7CDWDK3X",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "light.living_room_main",
+      "last_changed": "2026-12-17T11:10:53.679810+00:00",
+      "last_reported": "2026-12-17T11:10:53.679810+00:00",
+      "last_updated": "2026-12-17T11:10:53.679810+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "color_mode": null,
+        "friendly_name": "Malé svetlo v obývačke",
+        "supported_color_modes": [
+          "onoff"
+        ],
+        "supported_features": 0
+      },
+      "context": {
+        "id": "01MA1V5A7FF0TM1RR3YWD33WH0",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "light.living_room_small",
+      "last_changed": "2026-12-17T11:10:53.679929+00:00",
+      "last_reported": "2026-12-17T11:10:53.679929+00:00",
+      "last_updated": "2026-12-17T11:10:53.679929+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "brightness": 100,
+        "color_mode": "brightness",
+        "friendly_name": "Svetlo v kuchyni",
+        "supported_color_modes": [
+          "brightness"
+        ],
+        "supported_features": 0
+      },
+      "context": {
+        "id": "01MA1V5A7GFFP0S7G816SGGK15",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "light.kitchen_main",
+      "last_changed": "2026-12-17T11:10:53.680126+00:00",
+      "last_reported": "2026-12-17T11:10:53.680126+00:00",
+      "last_updated": "2026-12-17T11:10:53.680126+00:00",
+      "state": "on"
+    },
+    {
+      "attributes": {
+        "color_mode": null,
+        "friendly_name": "Svetlo v kúpeľni",
+        "supported_color_modes": [
+          "onoff"
+        ],
+        "supported_features": 0
+      },
+      "context": {
+        "id": "01MA1V5A7G1V1ZHB4JD3ZXJJR0",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "light.bathroom_main",
+      "last_changed": "2026-12-17T11:10:53.680323+00:00",
+      "last_reported": "2026-12-17T11:10:53.680323+00:00",
+      "last_updated": "2026-12-17T11:10:53.680323+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "device_class": "temperature",
+        "friendly_name": "Senzor teploty v obývačke",
+        "state_class": "measurement",
+        "unit_of_measurement": "°C"
+      },
+      "context": {
+        "id": "01MA1V5A7GFWWWHKWZ4Y314MPA",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.obyvacka_senzor_teploty_v_obyvacke_temperature",
+      "last_changed": "2026-12-17T11:10:53.680923+00:00",
+      "last_reported": "2026-12-17T11:10:53.680923+00:00",
+      "last_updated": "2026-12-17T11:10:53.680923+00:00",
+      "state": "22.5"
+    },
+    {
+      "attributes": {
+        "device_class": "humidity",
+        "friendly_name": "Senzor vlhkosti v kuchyni",
+        "state_class": "measurement",
+        "unit_of_measurement": "%"
+      },
+      "context": {
+        "id": "01MA1V5A7H5AFV43V7466XKCVR",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.kitchen_humidity",
+      "last_changed": "2026-12-17T11:10:53.681283+00:00",
+      "last_reported": "2026-12-17T11:10:53.681283+00:00",
+      "last_updated": "2026-12-17T11:10:53.681283+00:00",
+      "state": "49.8"
+    },
+    {
+      "attributes": {
+        "device_class": "humidity",
+        "friendly_name": "Senzor vlhkosti v kúpeľni",
+        "state_class": "measurement",
+        "unit_of_measurement": "%"
+      },
+      "context": {
+        "id": "01MA1V5A7HSN6GW6Z01FSHP696",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "sensor.bathroom_humidity",
+      "last_changed": "2026-12-17T11:10:53.681580+00:00",
+      "last_reported": "2026-12-17T11:10:53.681580+00:00",
+      "last_updated": "2026-12-17T11:10:53.681580+00:00",
+      "state": "48.6"
+    },
+    {
+      "attributes": {
+        "device_class": "switch",
+        "friendly_name": "Switch Televízor"
+      },
+      "context": {
+        "id": "01MA1V5A7JPYHRB31DGEG3PX5Z",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "switch.living_room_tv",
+      "last_changed": "2026-12-17T11:10:53.682167+00:00",
+      "last_reported": "2026-12-17T11:10:53.682167+00:00",
+      "last_updated": "2026-12-17T11:10:53.682167+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "device_class": "switch",
+        "friendly_name": "Switch Kávovar"
+      },
+      "context": {
+        "id": "01MA1V5A7JKPVVFX0CQ56FSSJ3",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "switch.kitchen_coffee_maker",
+      "last_changed": "2026-12-17T11:10:53.682424+00:00",
+      "last_reported": "2026-12-17T11:10:53.682424+00:00",
+      "last_updated": "2026-12-17T11:10:53.682424+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "auto_update": false,
+        "display_precision": 0,
+        "entity_picture": "/api/brands/integration/ha_mcp_tools/icon.png",
+        "friendly_name": "HA-MCP — Manage Home Assistant with AI",
+        "in_progress": false,
+        "installed_version": "v9.5.0",
+        "latest_version": "v9.5.0",
+        "release_summary": null,
+        "release_url": "https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0",
+        "skipped_version": null,
+        "supported_features": 23,
+        "title": null,
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V5AWQK1Z2R1XXGJMZWDRT",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.ha_mcp_manage_home_assistant_with_ai",
+      "last_changed": "2026-12-17T11:10:54.359565+00:00",
+      "last_reported": "2026-12-17T11:10:54.359565+00:00",
+      "last_updated": "2026-12-17T11:10:54.359565+00:00",
+      "state": "off"
+    },
+    {
+      "attributes": {
+        "auto_update": false,
+        "display_precision": 0,
+        "entity_picture": "/api/brands/integration/synthetic_home/icon.png",
+        "friendly_name": "Synthetic Home",
+        "in_progress": false,
+        "installed_version": "4.1.1",
+        "latest_version": "4.2.0",
+        "release_summary": null,
+        "release_url": "https://github.com/allenporter/home-assistant-synthetic-home/releases/tag/4.2.0",
+        "skipped_version": null,
+        "supported_features": 23,
+        "title": null,
+        "update_percentage": null
+      },
+      "context": {
+        "id": "01MA1V5AWQXF368VZEH96VJP8A",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "update.synthetic_home",
+      "last_changed": "2026-12-17T11:10:54.359956+00:00",
+      "last_reported": "2026-12-17T11:10:54.359956+00:00",
+      "last_updated": "2026-12-17T11:10:54.359956+00:00",
+      "state": "on"
+    },
+    {
+      "attributes": {
+        "friendly_name": "Prekladač Google en com Google Translate en com"
+      },
+      "context": {
+        "id": "01MA1V5AWRP36RZ6XGV0TN17SM",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "tts.prekladac_google_en_com_google_translate_en_com",
+      "last_changed": "2026-12-17T11:10:54.360859+00:00",
+      "last_reported": "2026-12-17T11:10:54.360859+00:00",
+      "last_updated": "2026-12-17T11:10:54.360859+00:00",
+      "state": "unknown"
+    },
+    {
+      "attributes": {
+        "friendly_name": "Nákupný zoznam",
+        "supported_features": 15
+      },
+      "context": {
+        "id": "01MA1V5AWS8DFRNGJYAH7RCM7M",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "todo.nakupny_zoznam",
+      "last_changed": "2026-12-17T11:10:54.361466+00:00",
+      "last_reported": "2026-12-17T11:10:54.361466+00:00",
+      "last_updated": "2026-12-17T11:10:54.361466+00:00",
+      "state": "0"
+    },
+    {
+      "attributes": {
+        "current": 0,
+        "friendly_name": "Test 0: Vypnutie klímy pri otvorení okna",
+        "id": "test_0_vypnutie_klimy",
+        "last_triggered": "2026-11-18T11:26:08.790049+00:00",
+        "mode": "single"
+      },
+      "context": {
+        "id": "01MA1V5AWTAZX955T1NNB7HDYP",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "automation.test_0_vypnutie_klimy_pri_otvoreni_okna",
+      "last_changed": "2026-12-17T11:10:54.362394+00:00",
+      "last_reported": "2026-12-17T11:10:54.362394+00:00",
+      "last_updated": "2026-12-17T11:10:54.362394+00:00",
+      "state": "on"
+    },
+    {
+      "attributes": {
+        "current": 0,
+        "friendly_name": "Test - vysoka vlhkost v kupelni",
+        "id": "humidity_test_automation",
+        "last_triggered": "2026-12-13T20:04:22.419406+00:00",
+        "mode": "single"
+      },
+      "context": {
+        "id": "01MA1V5AWTW2SY2N152PE6P3EY",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "automation.test_vysoka_vlhkost_v_kupelni",
+      "last_changed": "2026-12-17T11:10:54.362569+00:00",
+      "last_reported": "2026-12-17T11:10:54.362569+00:00",
+      "last_updated": "2026-12-17T11:10:54.362569+00:00",
+      "state": "on"
+    },
+    {
+      "attributes": {
+        "friendly_name": "HA-MCP Server Access"
+      },
+      "context": {
+        "id": "01MA1V5AXV8CRSGAYT6ADFXE31",
+        "parent_id": null,
+        "user_id": null
+      },
+      "entity_id": "switch.ha_mcp_server_access",
+      "last_changed": "2026-12-17T11:10:54.395426+00:00",
+      "last_reported": "2026-12-17T11:10:54.395426+00:00",
+      "last_updated": "2026-12-17T11:10:54.395426+00:00",
+      "state": "on"
+    }
+  ]
+}
